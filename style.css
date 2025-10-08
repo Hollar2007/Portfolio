@@ -1,0 +1,34 @@
+.header{
+    text-align: center;
+    font-size: 30px;
+}
+
+body{
+    background-color: brown;
+}
+
+.main{
+    text-align: right;
+    font-size: 20px;
+    
+
+}
+
+.about{
+    text-align: center;
+    background-color: darkslategray;
+    font-size: 20px;
+}
+
+.skills{
+    text-align: center;
+    background-color: aquamarine;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.project{
+    text-align: center;
+    background-color: lightskyblue;
+    font-size: 25px;
+}
