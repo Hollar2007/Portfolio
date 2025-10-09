@@ -1,34 +1,128 @@
-.header{
+/* ======== General Styles ======== */
+body {
+    font-family:initial;
+    margin: 5px;
+    background-color: grey;
+    color: royalblue;
+}
+
+/* ======== Header ======== */
+header {
+    background-color: lightgray; 
+    color: blue;
     text-align: center;
-    font-size: 30px;
+    padding: 20px;
 }
 
-body{
-    background-color: brown;
+.nav{
+    font-size: 20px;
+    font-family: 'Times New Roman', Times, serif;
 }
 
+
+nav ul li {
+    display: inline-flex;
+    margin: 10px;
+}
+
+nav ul li a {
+    color: black;
+    text-decoration: none;
+    font-size: 21px;
+    font-family:cursive;
+    cursor: pointer;
+}
+
+nav ul li a:hover{
+    color: orangered;
+}
+
+/* ======== Main Content ======== */
 .main{
-    text-align: right;
-    font-size: 20px;
-    
-
+    max-width: 1000px;
+    margin: 20px ;
+    padding: 0 20px;
 }
 
-.about{
-    text-align: center;
-    background-color: darkslategray;
-    font-size: 20px;
-}
-
-.skills{
-    text-align: center;
-    background-color: aquamarine;
-    font-size: 20px;
+.section{
     margin-bottom: 20px;
+    color: brown;
+    font-size: 20px;
 }
 
-.project{
-    text-align: center;
-    background-color: lightskyblue;
-    font-size: 25px;
+h2 {
+    color: black;
+    border-bottom: 2px solid #222;
+    padding-bottom: 5px;
 }
+
+/* ======== Skills Section ======== */
+.skills{
+    display:block;
+    font-family:cursive;
+}
+
+.skill {
+    background: black;
+    color: magenta;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* ======== Projects Section ======== */
+.project {
+    background: lightgray;
+    color: brown;
+    font-size: 20px;
+    padding: 5px;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* ======== Contact Form ======== */
+form {
+    background: lightgrey;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+form label {
+    display: block;
+    padding: 10px;
+    margin: 5px;
+}
+
+form input, form textarea {
+    width: 80%;
+    padding: 12px;
+    border: 10px solid lightgoldenrodyellow\;
+    border-radius: 4px;
+}
+
+form button {
+    margin-top: 5px;
+    background-color: black;
+    font-size: 15px;
+    color: sienna;
+    border: 10px;
+    padding: 5px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: orangered;
+}
+
+/* ======== Footer ======== */
+#footer{
+    background-color: #222;
+    color: teal;
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+
